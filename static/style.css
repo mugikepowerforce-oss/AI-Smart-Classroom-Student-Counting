@@ -1,0 +1,117 @@
+/* General styling */
+
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background: #f1f5f9;
+color: #1e293b;
+}
+
+/* Header */
+header {
+background: #0f172a;
+color: white;
+padding: 25px 40px;
+}
+
+header h1 {
+font-size: 28px;
+margin-bottom: 8px;
+}
+
+header p {
+color: #94a3b8;
+}
+
+/* Main dashboard */
+main {
+padding: 40px;
+}
+
+.dashboard {
+max-width: 1100px;
+margin: auto;
+}
+
+.dashboard h2 {
+margin-bottom: 25px;
+}
+
+/* Student counter */
+.counter {
+background: white;
+padding: 30px;
+border-radius: 12px;
+margin-bottom: 25px;
+box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.counter h3 {
+color: #64748b;
+margin-bottom: 15px;
+}
+
+.counter h1 {
+font-size: 45px;
+color: #2563eb;
+}
+
+/* Upload section */
+.upload-section {
+background: white;
+padding: 30px;
+border-radius: 12px;
+margin-bottom: 25px;
+box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.upload-section h3 {
+margin-bottom: 20px;
+}
+
+input[type="file"] {
+display: block;
+margin-bottom: 20px;
+}
+
+/* Button */
+button {
+background: #2563eb;
+color: white;
+border: none;
+padding: 12px 25px;
+border-radius: 6px;
+cursor: pointer;
+font-size: 15px;
+}
+
+button:hover {
+background: #1d4ed8;
+}
+
+/* Video section */
+.video-section {
+background: white;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.video-section h3 {
+margin-bottom: 20px;
+}
+
+#videoDisplay {
+background: #0f172a;
+color: #94a3b8;
+min-height: 300px;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 10px;
+}

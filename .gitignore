@@ -1,0 +1,9 @@
+__pycache__/
+venv/
+.venv/
+*.pyc
+.env
+uploads/*
+processed/*
+*.zip
+dataset/images/

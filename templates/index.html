@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Classroom AI</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<header>
+    <h1>Smart Classroom AI</h1>
+    <p>AI-Powered Student Counting System</p>
+</header>
+
+<main>
+
+    <section class="dashboard">
+
+        <h2>Classroom Dashboard</h2>
+
+        <div class="counter">
+            <h3>Students Detected</h3>
+            <h1 id="studentCount">0</h1>
+        </div>
+
+        <div class="upload-section">
+
+            <h3>Upload Classroom Video</h3>
+
+            <input type="file" id="videoFile" accept="video/*">
+
+            <button id="startBtn">Start Detection</button>
+
+        </div>
+
+        <div class="video-section">
+
+            <h3>Detection Results</h3>
+
+            <div id="videoDisplay">
+                Your processed video will appear here.
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
